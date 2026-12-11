@@ -1,0 +1,78 @@
+[
+  {
+    "id": "bus-station-college",
+    "startName": "Enniskillen Bus Station",
+    "startAddress": "Enniskillen Bus Station, Wellington Road, BT74 7NP",
+    "destinationName": "South West College Erne Campus",
+    "destinationShort": "SW College · Erne Campus",
+    "destinationAddress": "1 Cornagrade Road, Enniskillen BT74 6DU",
+    "image": "assets/photos/ebeaf670-58eb-4c97-8f8c-000c72be5160.png",
+    "imageAlt": "Destination photograph: South West College Erne Campus",
+    "status": "New Example · Route Check Needed",
+    "details": {
+      "outwardTime": "Mon - Sat 08:40, 09:00, 11:00, 13:00, 14:00, 16:50\nSundays - not on Sundays",
+      "stop": "Board within the bus station concourse. Check the electronic departure screens or listen for announcements for the 397A Enniskillen Town Service. The first stop after departure is Down Street, approximately 5 minutes later.",
+      "walk": "Enniskillen Bus Station is centrally located near Erneside Shopping Centre and the taxi rank, with covered boarding bays, seating, timetable displays, and step-free access. Enniskillen Town Service is a circular route operating from Enniskillen Bus Station via Hillview, Drumbawn and South West Acute Hospital, returning to Enniskillen Bus Station.",
+      "bus": "397A town service",
+      "fare": "Adult Single is a one-way ticket, Day Return allows one outward and one return journey on the same day, concessionary tickets are for eligible pass holders at reduced or no cost, and Smartlink/iLink tickets offer prepaid or unlimited travel options across eligible Translink services.",
+      "payment": "Passengers can pay using cash, contactless bank card/mobile payment, Smartlink credit, an iLink pass, or an eligible concessionary SmartPass.",
+      "arrivalStop": "South West College (about 6 minutes from departure)",
+      "landmark": "Enniskillen Bus Station (depart)\nDown Street (about 5 minutes from departure)\nQueen Elizabeth Road (about 5 minutes from departure)\nThe Queen Elizabeth Roundabout is the landmark picture and the bus will start to turn right\nAlight at the South West College bus stop on the Cornagrade Road",
+      "arrivalWalk": "Alight at the South West College bus stop and follow the clearly marked pedestrian path from the roadside directly into the main entrance of South West College Enniskillen Campus, a walk of approximately 1-2 minutes.",
+      "returnTime": "Mon - Sat 08:46, 09:06,11:06, 13:06, 14:06, 15:06, 16:56\nSundays - not on Sundays\nIt takes approximately 40 minutes except 8:46 back at 09:04",
+      "returnStop": "The journey from South West College back to the depot takes approximately 41 minutes.",
+      "returnWalk": "Exit South West College onto Cornagrade Road and use the nearby Translink bus stop on  the college for services returning to Enniskillen Bus Station. The walk is approximately 1-2 minutes.",
+      "returnBus": "397A Circular Town Service. Remain on the bus as it travels via Derrin Park, Hillview, Drumbawn, South West Acute Hospital, Derrychara Link, and then returns to Enniskillen Bus Station.",
+      "returnFare": "Adult Single is a one-way ticket, Day Return allows one outward and one return journey on the same day, concessionary tickets are for eligible pass holders at reduced or no cost, and Smartlink/iLink tickets offer prepaid or unlimited travel options across eligible Translink services.",
+      "homeStop": "The journey ends at Enniskillen Bus Station within the main concourse area.",
+      "homeLandmark": "Board the 397A at the South West College stop, remain on the bus as it travels via Derrin Park, Hillview, Drumbawn, South West Acute Hospital, Derrychara Link, and then returns to Enniskillen Bus Station.",
+      "homeWalk": "",
+      "checkedDate": "2026-11-16",
+      "notes": "Remember to carry cash or card to pay for your ticket."
+    },
+    "photos": {
+      "outwardStop": "assets/photos/ca24c105-98b2-4d72-8e27-6e8dd0adf542.png",
+      "landmark": "assets/photos/30e62ccc-4c97-4129-b697-203c977c4ae2.png",
+      "returnStop": "assets/photos/a27bbf80-fcbe-4e3d-ba36-3ceb41082e12.png",
+      "destination": "assets/photos/ebeaf670-58eb-4c97-8f8c-000c72be5160.png"
+    }
+  },
+  {
+    "id": "bbfd9418-11fe-49c4-a5fb-71d77f59b2b2",
+    "image": "assets/photos/29efeccd-c1ac-4fe1-9474-d6204ad7aa11.png",
+    "imageAlt": "Destination photograph: South West Acute Hospital, Enniskillen",
+    "details": {
+      "outwardTime": "",
+      "stop": "",
+      "walk": "",
+      "bus": "",
+      "fare": "",
+      "payment": "",
+      "arrivalStop": "",
+      "landmark": "",
+      "arrivalWalk": "",
+      "returnTime": "",
+      "returnStop": "",
+      "returnWalk": "",
+      "returnBus": "",
+      "returnFare": "",
+      "homeStop": "",
+      "homeLandmark": "",
+      "homeWalk": "",
+      "checkedDate": "",
+      "notes": "Journey Details have yet to be added."
+    },
+    "photos": {
+      "outwardStop": "assets/photos/9934d517-305e-443c-889d-8f18a49a8a67.png",
+      "landmark": "assets/photos/ac2f143c-6684-4ceb-b5d8-5a15a7196ccd.png",
+      "returnStop": "assets/photos/c0055a1f-0479-44d4-bbf3-631044ceb392.png",
+      "destination": "assets/photos/29efeccd-c1ac-4fe1-9474-d6204ad7aa11.png"
+    },
+    "startName": "Enniskillen Bus Station",
+    "startAddress": "Enniskillen Bus Station, Wellington Road, BT74 7NP",
+    "destinationName": "South West Acute Hospital, Enniskillen",
+    "destinationShort": "South West Acute Hospital",
+    "destinationAddress": "124 Irvinestown Road, Enniskillen, BT74 6DN",
+    "status": "Practice guide · route check needed"
+  }
+]
